@@ -41,7 +41,7 @@ room at any time.
 ## Your choices
 
 Uninstalling the app removes everything stored on your phone. To ask us to delete anything held for an online
-room, email [YOUR EMAIL] with the room code.
+room, email iamhp2k@gmail.com with the room code.
 
 ## Changes
 
