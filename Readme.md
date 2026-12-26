@@ -1,6 +1,6 @@
 # Privacy policy: text2play
 
-*Last updated: 14-11-2026*
+*Last updated: 26-12-2026*
 
 text2play ("the app") is a word game made by hpnightowl. Contact: iamhp2k@gmail.com.
 
